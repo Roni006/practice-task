@@ -1,5 +1,5 @@
  const students = [
-    { name: "রাহুল", passingYear: 2021, city: "Dhaka" },
+    { name: "রাহুল", pass_Year: 2021, city: "Dhaka" },
     { name: "সারা", passingYear: 2022, city: "Dhaka" },
     { name: "অনিক", passingYear: 2023, city: "Chittagong" },
     { name: "মিতা", passingYear: 2024, city: "Dhaka" },
@@ -21,13 +21,13 @@
     { name: "সাকিব", passingYear: 2025, city: "Dhaka" },
 ];
 
-const filteredStudents = students.filter(student =>
-    student.passingYear >= 2022 &&
-    student.passingYear <= 2025 &&
+const student_Data = students.filter(student =>
+    student.pass_Year >= 2022 &&
+    student.pass_Year <= 2025 &&
     student.city === "Dhaka"
 );
 
 console.log("The Students is Passed in 2022-2025 & Live in Dhaka city):");
-filteredStudents.forEach(student => {
-    console.log(`${student.name} - ${student.passingYear}, ${student.city}`);
+student_Data.forEach(student => {
+    console.log(`${student.name} - ${student.pass_Year}, ${student.city}`);
 });
